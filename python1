@@ -1,0 +1,48 @@
+exercise1 Python
+def exercise_1_basics():
+    """
+    Goal: Practice basic syntax and string formatting.
+    """
+    Course = "Cmp170"
+    Course_Students = 30
+
+    print(f"The course {Course} has {Course_Students} students.")
+
+
+def exercise_2_collections():
+    """
+    Goal: Manipulate lists and dictionaries.
+    """
+    colors = ["Black", "White", "Yellow", "Purple", "Pink"]
+    colors.append("Orange")
+    print(colors)
+
+    student = {
+        "name": "Ibrahim",
+        "gpa": 4.0
+    }
+
+    print(student)
+
+
+def exercise_3_logic():
+    """
+    Goal: Use loops and conditionals.
+    """
+    numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    evens = []
+
+    for num in numbers:
+        if num % 2 == 0:
+            evens.append(num)
+
+    print("Even numbers:", evens)
+
+
+if __name__ == "__main__":
+    print("--- Exercise 1 ---")
+    exercise_1_basics()
+    print("\n--- Exercise 2 ---")
+    exercise_2_collections()
+    print("\n--- Exercise 3 ---")
+    exercise_3_logic()
